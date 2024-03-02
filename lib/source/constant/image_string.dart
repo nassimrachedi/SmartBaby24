@@ -4,3 +4,7 @@ const String splashImage = "assets/images/icone_screen.png";
 
 
 const String ImageDeGarde = "assets/images/imageDegardeP.png";
+
+const String OnBordingImage1 ="assets/images/imageDegardeP.png";
+const String OnBordingImage2 ="assets/images/imageDegardeP.png";
+const String OnBordingImage3 ="assets/images/imageDegardeP.png";
