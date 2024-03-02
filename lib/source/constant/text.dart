@@ -1,0 +1,5 @@
+
+
+
+
+const nomApp =" Smart Baby ";
