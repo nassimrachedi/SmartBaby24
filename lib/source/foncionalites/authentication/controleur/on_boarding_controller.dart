@@ -38,8 +38,8 @@ class OnBoardingController extends GetxController{
     OnBoardingPage(
       model: OnBoardingModel(
         image: OnBordingImage3,
-        title: tOnBoardingTitle2,
-        subTitle: tOnBoardingSubTitle2,
+        title: tOnBoardingTitle3,
+        subTitle: tOnBoardingSubTitle3,
         counterText: tOnBoardingCounter3,
         bgColor: OnboardingColor3,
 
