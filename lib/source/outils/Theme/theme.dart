@@ -10,5 +10,6 @@ class appTheme{
 
   ),
   ));
-  static ThemeData darkTheme = ThemeData(brightness: Brightness.dark);
+  static ThemeData darkTheme = ThemeData(
+      brightness: Brightness.dark,);
 }

@@ -11,3 +11,5 @@ const String OnBordingImage3 ="assets/images/imageDegardeP.png";
 
 
 const String tWelcomeScreenImage ="assets/images/imageDegardeP.png";
+
+const String googleIcon ="assets/logo/google.png";

@@ -1,8 +1,11 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/get_navigation.dart';
 import 'package:smartbaby/source/constant/colors.dart';
 import 'package:smartbaby/source/constant/sizes.dart';
+import 'package:smartbaby/source/foncionalites/authentication/screen/login.dart';
 
 import '../../../../constant/image_string.dart';
 import '../../../../constant/text.dart';
@@ -33,7 +36,7 @@ class ChooseYourRole extends StatelessWidget {
             Row(
               children: [
                 Expanded(child: OutlinedButton
-                  (onPressed: (){},
+                  (onPressed: () => Get.to(() =>const LoginScreen()),
                     style: OutlinedButton.styleFrom(
                       shape: RoundedRectangleBorder(),
                       foregroundColor: Colors.pink,
@@ -42,6 +45,8 @@ class ChooseYourRole extends StatelessWidget {
                     ),
                     child: Text("Parent"))),
                 SizedBox(width: 10.0,),
+
+
                 Expanded(child: OutlinedButton(onPressed: (){} ,
                     style: OutlinedButton.styleFrom(
                     shape: RoundedRectangleBorder(),
