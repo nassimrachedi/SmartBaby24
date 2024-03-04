@@ -5,11 +5,13 @@ const String splashImage = "assets/images/icone_screen.png";
 
 const String ImageDeGarde = "assets/images/imageDegardeP.png";
 
-const String OnBordingImage1 ="assets/images/imageDegardeP.png";
-const String OnBordingImage2 ="assets/images/imageDegardeP.png";
 const String OnBordingImage3 ="assets/images/imageDegardeP.png";
+const String OnBordingImage1 ="assets/images/I5.jpg";
+const String OnBordingImage2 ="assets/images/I3.jpg";
+const String SignInScreenImage ="assets/images/I4.jpg";
 
 
 const String tWelcomeScreenImage ="assets/images/imageDegardeP.png";
 
 const String googleIcon ="assets/logo/google.png";
+

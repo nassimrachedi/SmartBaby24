@@ -21,3 +21,11 @@ const String tChooseRoleText = "Choose your role ";
 
 const String tWelcomeTitle ="Welcome";
 const String tWelcomeSubTitle = "";
+
+
+const String LoginTitle = "bienvenue sur la page de login ";
+const String LoginSubTitle = "login sub titre";
+
+
+const String SignUpTitle = "bienvenue sur la page de SignUp ";
+const String SignUpSubTitle = "Sign Up";

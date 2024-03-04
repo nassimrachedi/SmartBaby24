@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:smartbaby/source/constant/image_string.dart';
 import 'dart:ffi';
 import 'package:get/get_navigation/get_navigation.dart';
+import 'package:smartbaby/constant/image_string.dart';
 import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/LoginFormWidget.dart';
 import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/loginHeader.dart';
 class LoginScreen extends StatelessWidget{
@@ -21,7 +22,9 @@ class LoginScreen extends StatelessWidget{
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                LoginHeaderWidget(size: size),
+                LoginHeaderWidget(
+                  size: size,
+                ),
                 const  LoginForm(),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.center,

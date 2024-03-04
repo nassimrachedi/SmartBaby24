@@ -9,7 +9,8 @@ class appTheme{
        color: Colors.black87,
 
   ),
-  ));
+  )
+  );
   static ThemeData darkTheme = ThemeData(
       brightness: Brightness.dark,);
 }
