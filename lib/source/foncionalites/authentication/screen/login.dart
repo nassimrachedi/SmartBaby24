@@ -5,6 +5,7 @@ import 'dart:ffi';
 import 'package:get/get_navigation/get_navigation.dart';
 import 'package:smartbaby/constant/image_string.dart';
 import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/LoginFormWidget.dart';
+import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/SignIn/signup.dart';
 import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/loginHeader.dart';
 class LoginScreen extends StatelessWidget{
   const LoginScreen ({Key? key}) : super(key: key);
@@ -40,7 +41,12 @@ class LoginScreen extends StatelessWidget{
                         label: Text("Sign In with google"))
                     ),
                     const SizedBox(height: 20,),
-                    TextButton(onPressed: (){},
+                    TextButton( onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => SignUpScreen()), // Replace YourLoginScreen with the actual class name for your login screen
+                      );
+                    },
                         child: const Text.rich(
                           TextSpan(
                             text: "Already have an account ? ",

@@ -16,6 +16,6 @@ class SplashScreenController extends GetxController{
     await Future.delayed(Duration(milliseconds: 500 ));
     animate.value = true;
     await Future.delayed(Duration(milliseconds: 5000 ));
-    Get.to(SignUpScreen());
+    Get.to(LoginScreen());
   }
 }

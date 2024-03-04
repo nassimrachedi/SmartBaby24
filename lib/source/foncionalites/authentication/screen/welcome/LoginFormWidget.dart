@@ -1,4 +1,10 @@
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:smartbaby/source/constant/sizes.dart';
+
+import '../../../../constant/text.dart';
+import '../forgot password/forgot_password_options/forgetPassword_btn_widget.dart';
+import '../forgot password/forgot_password_options/forget_password_model_sheet.dart';
 
 
 class LoginForm extends StatelessWidget {
@@ -21,7 +27,7 @@ class LoginForm extends StatelessWidget {
                   hintText: "E-mail",
                   border: OutlineInputBorder()),
             ),
-            const SizedBox(height: 20,),
+            const SizedBox(height: 10,),
             TextFormField(
               decoration: const InputDecoration(
                 prefixIcon: Icon(Icons.fingerprint),
@@ -37,7 +43,9 @@ class LoginForm extends StatelessWidget {
             Align(
               alignment: Alignment.centerRight,
               child: TextButton(
-                onPressed: () {},
+                onPressed: () {
+                  ForgetPasswordScreen.buildShowModalBottomSheet(context);
+                },
                 child: const Text("Forget Password ?"),
               ),
             ),

@@ -12,7 +12,7 @@ class SignUpFormWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.symmetric(vertical: tFormHeight-10),
+      padding: const EdgeInsets.symmetric(vertical: tFormHeight-25),
       child: Form(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -20,49 +20,29 @@ class SignUpFormWidget extends StatelessWidget {
             TextFormField(
               decoration: const InputDecoration(
                 label: Text("Full Name "),
-                prefixIcon: Icon(Icons.person_outline_rounded, color:color1),
-                border: OutlineInputBorder(),
-                labelStyle: TextStyle(color:color1),
-                focusedBorder: OutlineInputBorder(
-                    borderSide: BorderSide(width: 2.0 ,color:color1)
-                ),
-              ),
+                prefixIcon: Icon(Icons.person_outline_rounded),
+                border: OutlineInputBorder()),
             ),
             SizedBox(height: tFormHeight-20,),
             TextFormField(
               decoration: const InputDecoration(
                 label: Text("E-Mail"),
-                prefixIcon: Icon(Icons.person_outline_rounded, color:color1),
-                border: OutlineInputBorder(),
-                labelStyle: TextStyle(color:color1),
-                focusedBorder: OutlineInputBorder(
-                    borderSide: BorderSide(width: 2.0 ,color: color1)
-                ),
-              ),
+                prefixIcon: Icon(Icons.person_outline_rounded),
+                 border: OutlineInputBorder()),
             ),
             SizedBox(height: tFormHeight-20,),
             TextFormField(
               decoration: const InputDecoration(
                 label: Text("Phone Number"),
-                prefixIcon: Icon(Icons.person_outline_rounded, color:color1),
-                border: OutlineInputBorder(),
-                labelStyle: TextStyle(color:color1 ),
-                focusedBorder: OutlineInputBorder(
-                    borderSide: BorderSide(width: 2.0 ,color:color1)
-                ),
-              ),
+                prefixIcon: Icon(Icons.person_outline_rounded),
+                  border: OutlineInputBorder()),
             ),
             SizedBox(height: tFormHeight-20,),
             TextFormField(
               decoration: const InputDecoration(
                 label: Text("Password "),
-                prefixIcon: Icon(Icons.person_outline_rounded, color:color1),
-                border: OutlineInputBorder(),
-                labelStyle: TextStyle(color:color1),
-                focusedBorder: OutlineInputBorder(
-                    borderSide: BorderSide(width: 2.0 ,color: color1)
-                ),
-              ),
+                prefixIcon: Icon(Icons.person_outline_rounded),
+                 border: OutlineInputBorder()),
             ),
             SizedBox(height: tFormHeight-10,),
             SizedBox(

@@ -27,5 +27,19 @@ const String LoginTitle = "bienvenue sur la page de login ";
 const String LoginSubTitle = "login sub titre";
 
 
-const String SignUpTitle = "bienvenue sur la page de SignUp ";
-const String SignUpSubTitle = "Sign Up";
+const String SignUpTitle = "Join us to explore exciting features and stay connected ";
+const String SignUpSubTitle = "";
+
+
+const String ForgetPasswordMailTitle = "E-Mail";
+const String ForgetPasswordMailSubTitle = "Reset via E-Mail verfication";
+
+const String ForgetPasswordPhoneTitle = "Phone No";
+const String ForgetPasswordPhoneSubTitle = "Reset via Phone verfication";
+
+
+const String OtpTitle = "CO\nDE";
+const String OtpSubTitle = "Verification";
+const String OtpMessage = "Enter the verification code sent at ";
+
+

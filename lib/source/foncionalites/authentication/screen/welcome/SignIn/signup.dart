@@ -8,7 +8,9 @@ import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/Sig
 import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/loginHeader.dart';
 import '../../../../../constant/image_string.dart';
 import '../../../../../constant/text.dart';
-import 'SignUpHeader.dart';
+import '../../login.dart';
+import 'FormHeader.dart';
+
 
 
 class SignUpScreen  extends StatelessWidget {
@@ -24,10 +26,12 @@ class SignUpScreen  extends StatelessWidget {
             padding: const EdgeInsets.all(tDefaultsize),
             child: Column(
               children: [
-                const SignUpHeaderWidget(
-                  image: SignInScreenImage,
+                const  FormHeaderWidget (
+                  image: SignInScreenImage ,
                   title: SignUpTitle,
                   subtitle: SignUpSubTitle,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  heightBetween: 40,
                 ),
                 SignUpFormWidget(),
                 Column(
@@ -41,7 +45,12 @@ class SignUpScreen  extends StatelessWidget {
                         label: Text("Sign In with google".toUpperCase()),
                       ),
                     ),
-                    TextButton(onPressed: (){},
+                    TextButton(onPressed: (){
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => LoginScreen()), // Replace YourLoginScreen with the actual class name for your login screen
+                      );
+                    },
                         child:  Text.rich(
                             TextSpan(
                               children: [

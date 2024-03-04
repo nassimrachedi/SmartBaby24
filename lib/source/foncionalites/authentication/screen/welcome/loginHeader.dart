@@ -17,9 +17,13 @@ class LoginHeaderWidget extends StatelessWidget {
       children: [
         Image(image: AssetImage(tWelcomeScreenImage),
             height: size.height * 0.3),
-        Text("bienvenue sur la page de login "),
-        Text("login sub titre"),
-
+        Text("Enter your credentials below to access your account ",
+          style: TextStyle(
+            fontSize: 18.0,
+            fontWeight: FontWeight.bold, // Set the text to bold
+          ),
+          textAlign: TextAlign.center,
+        ),
       ],
     );
   }

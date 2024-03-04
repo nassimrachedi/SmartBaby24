@@ -15,3 +15,6 @@ const String tWelcomeScreenImage ="assets/images/imageDegardeP.png";
 
 const String googleIcon ="assets/logo/google.png";
 
+const String forgetPasswordEmail ="assets/images/email.png";
+
+const String forgetPasswordPhone ="assets/images/phone.jpg";
