@@ -4,9 +4,9 @@
 
 const nomApp =" Smart Baby ";
 
-const String tOnBoardingTitle1 ="";
-const String tOnBoardingTitle2 ="";
-const String tOnBoardingTitle3="";
+const String tOnBoardingTitle1 = "Monitor your baby's health in real-time with our innovative system";
+const String tOnBoardingTitle2 ="Track heart rate, oxygen levels, temperature, and baby's sounds";
+const String tOnBoardingTitle3=" Whether you're a parent or healthcare professional, gain comprehensive insights into your little one's well-being";
 const String tOnBoardingSubTitle1 ="";
 const String tOnBoardingSubTitle2 ="";
 const String tOnBoardingSubTitle3 ="";

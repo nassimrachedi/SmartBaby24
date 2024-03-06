@@ -43,7 +43,7 @@ class  ForgetPasswordMailScreen extends StatelessWidget {
                         children: [
                           TextFormField(
                             decoration: InputDecoration(
-                              label: Text( ForgetPasswordMailTitle),
+                              label: Text(ForgetPasswordMailTitle),
                               hintText:  ForgetPasswordMailTitle,
                               prefixIcon: Icon(Icons.mail_outline_rounded),
                               border: OutlineInputBorder(),),

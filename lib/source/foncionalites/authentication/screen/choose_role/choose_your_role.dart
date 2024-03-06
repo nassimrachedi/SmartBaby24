@@ -47,7 +47,8 @@ class ChooseYourRole extends StatelessWidget {
                 SizedBox(width: 10.0,),
 
 
-                Expanded(child: OutlinedButton(onPressed: (){} ,
+                Expanded(child: OutlinedButton(
+                    onPressed: () => Get.to(() =>const LoginScreen()),
                     style: OutlinedButton.styleFrom(
                     shape: RoundedRectangleBorder(),
                     foregroundColor: Colors.blue,

@@ -7,8 +7,9 @@ import 'package:smartbaby/source/constant/text.dart';
 import 'package:smartbaby/source/model/on_boarding_model.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import '../../controleur/on_boarding_controller.dart';
-import '../login.dart';
+import '../choose_role/choose_your_role.dart';
 import 'on_boarding_page_widget.dart';
+
 
 class OnBoardingScreen extends StatelessWidget {
   @override
@@ -48,8 +49,8 @@ class OnBoardingScreen extends StatelessWidget {
               top: 50,
               right: 20,
               child: TextButton(
-                onPressed: () => Get.to(() =>const LoginScreen()), // modifyight pour l'insant akken mais ar tcluiqduidh af skip akemyawi ar la page de login
-                child: const Text("Skip", style: TextStyle(color: Colors.grey),),
+                onPressed: () => Get.to(() =>const ChooseYourRole()), // modifyight pour l'insant akken mais ar tcluiqduidh af skip akemyawi ar la page de login
+                child: const Text("Skip", style: TextStyle(color: Colors.black),),
           ),
           ),
           Obx(

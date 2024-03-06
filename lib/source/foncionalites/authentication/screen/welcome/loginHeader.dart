@@ -15,7 +15,7 @@ class LoginHeaderWidget extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Image(image: AssetImage(tWelcomeScreenImage),
+        Image(image: AssetImage(LoginScreenImage),
             height: size.height * 0.3),
         Text("Enter your credentials below to access your account ",
           style: TextStyle(

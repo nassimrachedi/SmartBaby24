@@ -24,12 +24,21 @@ class OnBoardingPage extends StatelessWidget {
           Image(image: AssetImage(model.image) , height: size.height * 0.5,),
           Column(
             children: [
-              Text(model.title, style: Theme.of(context).textTheme.headline1),
+              Text(model.title,
+              style: TextStyle(
+                fontSize: 18.0,
+                fontWeight: FontWeight.w500,
+                color: Colors.black,
+                letterSpacing: 1.2,
+                height: 1.5,
+              ),
+                textAlign: TextAlign.center,
+              ),
               Text(model.subTitle, textAlign: TextAlign.center,),
             ],
           ),
           Text(model.counterText, style: Theme.of(context).textTheme.headline6,),
-          SizedBox(height: 80,),
+          SizedBox(height: 100,),
         ],
       ),
     );

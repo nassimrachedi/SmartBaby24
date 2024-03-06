@@ -13,6 +13,8 @@ const String SignInScreenImage ="assets/images/I4.jpg";
 
 const String tWelcomeScreenImage ="assets/images/imageDegardeP.png";
 
+const String LoginScreenImage ="assets/images/I1.jpg";
+
 const String googleIcon ="assets/logo/google.png";
 
 const String forgetPasswordEmail ="assets/images/email.png";

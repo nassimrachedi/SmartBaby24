@@ -7,6 +7,7 @@ import '../../../constant/colors.dart';
 import '../../../constant/image_string.dart';
 import '../../../constant/text.dart';
 import '../../../model/on_boarding_model.dart';
+import '../screen/choose_role/choose_your_role.dart';
 import '../screen/on_boarding/on_boarding_page_widget.dart';
 
 
@@ -54,6 +55,10 @@ class OnBoardingController extends GetxController{
        controller.animateToPage(page: nextpage);
      }
      onPageChangedCallback( int activePageIndex) => currentPage.value = activePageIndex;
+
+
+
+
 
 
 }

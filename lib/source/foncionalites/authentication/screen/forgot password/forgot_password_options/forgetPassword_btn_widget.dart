@@ -16,6 +16,9 @@ class ForgetPasswordWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    Color iconColor = Theme.of(context).brightness == Brightness.dark
+        ? Colors.white
+        : Colors.black;
     return GestureDetector(
       onTap: onTap ,
       child: Container(
@@ -31,7 +34,7 @@ class ForgetPasswordWidget extends StatelessWidget {
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: Theme.of(context).textTheme.headline5,),
+                Text(title, style: Theme.of(context).textTheme.headline5),
                 Text(subTitle,
                   style: Theme.of(context).textTheme.bodyText2,),
               ],
