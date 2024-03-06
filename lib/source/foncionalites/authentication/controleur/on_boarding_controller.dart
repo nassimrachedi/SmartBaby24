@@ -49,7 +49,7 @@ class OnBoardingController extends GetxController{
   ];
 
 
-     Skip()=> controller.jumpToPage(page: 2) ;
+
      animateToNextSlide(){
        int nextpage = controller.currentPage + 1;
        controller.animateToPage(page: nextpage);
