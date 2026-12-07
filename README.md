@@ -41,6 +41,12 @@ SmartBaby aims to help babies get care sooner and to give their parents peace of
 parents follow their baby's vital signs (heart rate, blood oxygen and temperature) and are alerted early,
 with a system that is affordable, needs no subscription, and is available in Arabic, French and English.
 
+### Why it matters
+
+- The first month of life is the most fragile: 2.3 million babies died in their first month in 2024 ([UNICEF](https://data.unicef.org/topic/child-survival/neonatal-mortality/)).
+- In Algeria, the neonatal mortality rate was 15 per 1,000 live births in 2023, above the regional average ([World Bank](https://thedocs.worldbank.org/en/doc/3b3b64984ba60cd3a0cafa5bef00f3b0-0140012025/original/Algeria.pdf)).
+- Existing baby monitors are expensive, often require a subscription paid with an international bank card, and are rarely available in Algeria or in Arabic.
+
 The project started in 2024 as our bachelor's final-year project (Licence ISIL) at USTHB in Algiers.
 
 The full project, which is not published here, pairs the app with a connected bracelet.
