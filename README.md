@@ -128,4 +128,4 @@ Developed as part of our bachelor's thesis at the Faculty of Computer Science of
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the authors.
+Released under the [MIT License](LICENSE).
