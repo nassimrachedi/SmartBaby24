@@ -36,9 +36,12 @@ Il ne mesure ni n'affiche aucun signe vital.
 
 ## About SmartBaby
 
-SmartBaby started in 2024 as our bachelor's final-year project (Licence ISIL) at USTHB in Algiers.
-Its goal is to help parents follow their baby's vital signs (heart rate, blood oxygen and temperature) and be alerted early,
+Newborns cannot tell anyone when something is wrong.
+SmartBaby aims to help babies get care sooner and to give their parents peace of mind:
+parents follow their baby's vital signs (heart rate, blood oxygen and temperature) and are alerted early,
 with a system that is affordable, needs no subscription, and is available in Arabic, French and English.
+
+The project started in 2024 as our bachelor's final-year project (Licence ISIL) at USTHB in Algiers.
 
 The full project, which is not published here, pairs the app with a connected bracelet.
 This repository opens its first building block: the account flow of the mobile app.
