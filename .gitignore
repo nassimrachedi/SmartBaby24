@@ -41,3 +41,23 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# --- Secrets and local configuration: never commit these ---
+# Firebase config (each developer generates their own with `flutterfire configure`)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Google Cloud service-account keys
+*service-account*.json
+*serviceAccount*.json
+
+# Android signing
+*.jks
+*.keystore
+android/key.properties
+
+# Environment files
+.env
+.env.*
