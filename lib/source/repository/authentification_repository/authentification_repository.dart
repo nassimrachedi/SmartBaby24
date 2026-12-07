@@ -2,6 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:smartbaby/source/foncionalites/authentication/screen/welcome/welcomescreen.dart';
+import 'package:smartbaby/source/foncionalites/dashboard/dashboard.dart';
 import 'package:smartbaby/source/repository/authentification_repository/exceptions/signup_email_password_failure.dart';
 
 class authenticationRepository extends GetxController{
